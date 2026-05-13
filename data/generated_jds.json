@@ -1,0 +1,76 @@
+[
+  {
+    "jd_id": "JD_001",
+    "title": "Data Engineer",
+    "description": "We are looking for a Data Engineer to design, build, and maintain scalable data pipelines. The ideal candidate has strong SQL skills, experience with cloud platforms, and proficiency in Python.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "AWS",
+      "ETL",
+      "Airflow",
+      "Data Modeling"
+    ],
+    "min_experience_years": 2
+  },
+  {
+    "jd_id": "JD_002",
+    "title": "Frontend Developer",
+    "description": "Seeking a talented Frontend Developer to create responsive, accessible web applications. Must be proficient in modern JavaScript frameworks and have a keen eye for UI/UX design.",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "CSS",
+      "HTML",
+      "TypeScript",
+      "Figma",
+      "REST API"
+    ],
+    "min_experience_years": 1
+  },
+  {
+    "jd_id": "JD_003",
+    "title": "Machine Learning Engineer",
+    "description": "Join our AI team as an ML Engineer. You will develop and deploy machine learning models at scale, work with large datasets, and collaborate with research scientists.",
+    "required_skills": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-Learn",
+      "MLOps",
+      "Docker",
+      "Statistics"
+    ],
+    "min_experience_years": 3
+  },
+  {
+    "jd_id": "JD_004",
+    "title": "DevOps Engineer",
+    "description": "We need a DevOps Engineer to automate infrastructure, manage CI/CD pipelines, and ensure high availability of production systems.",
+    "required_skills": [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "CI/CD",
+      "Linux",
+      "Monitoring"
+    ],
+    "min_experience_years": 2
+  },
+  {
+    "jd_id": "JD_005",
+    "title": "Product Manager",
+    "description": "Looking for an experienced Product Manager to drive product strategy, work cross-functionally with engineering and design teams, and deliver user-centric products.",
+    "required_skills": [
+      "Product Strategy",
+      "Agile",
+      "User Research",
+      "Data Analysis",
+      "Roadmapping",
+      "Stakeholder Management"
+    ],
+    "min_experience_years": 3
+  }
+]
